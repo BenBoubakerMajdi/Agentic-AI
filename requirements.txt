@@ -1,0 +1,19 @@
+# Core dependencies
+requests
+python-dotenv
+
+# Web framework (for generated code)
+fastapi
+uvicorn
+
+# Testing
+pytest
+httpx
+
+# Optional: CrewAI framework (we'll use this in Phase 2)
+crewai==1.8.0
+crewai-tools==1.8.0
+
+# Code quality tools
+black
+flake8

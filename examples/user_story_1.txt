@@ -1,0 +1,17 @@
+En tant qu'utilisateur,
+je veux une API REST pour gérer une bibliothèque de livres
+afin de pouvoir créer, consulter, modifier et supprimer des livres.
+
+Chaque livre a:
+- id (unique)
+- titre
+- auteur
+- année de publication
+- ISBN
+
+L'API doit permettre:
+- Ajouter un nouveau livre
+- Lister tous les livres
+- Rechercher un livre par ID
+- Mettre à jour les informations d'un livre
+- Supprimer un livre
